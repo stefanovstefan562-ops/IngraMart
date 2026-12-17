@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/IngraMart.Data.Models/IngraMart.Data.Models.csproj" />
+    <Project Path="src/IngraMart.Data/IngraMart.Data.csproj" />
+    <Project Path="src/IngraMart.Services/IngraMart.Services.csproj" />
+    <Project Path="src/IngraMart.Web/IngraMart.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/IngraMart.Tests/IngraMart.Tests.csproj" />
+  </Folder>
+</Solution>
